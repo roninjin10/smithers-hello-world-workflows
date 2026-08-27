@@ -4,7 +4,7 @@ A minimal public Smithers workflow for testing the [smithers.directory](https://
 
 ## Workflow
 
-- `hello-world` — prints a durable greeting via a static Smithers task
+- `hello-world` — returns a durable greeting via an Effect-based Smithers Flow
 
 ## Install
 
@@ -15,8 +15,12 @@ npx smithers-directory add ralfboltshauser/smithers-hello-world-workflows
 ## Run
 
 ```bash
-smithers init
-bunx smithers-orchestrator up .smithers/workflows/hello-world.tsx --input '{"name":"world"}'
+npm install --ignore-scripts --no-audit --no-fund
+npm run typecheck
+npm test -- --run
 ```
 
 Not affiliated with [smithers.sh](https://smithers.sh).
+
+The `@smthrs/*` dependencies currently use local `file:` paths to
+`/Users/williamcory/flows/flows`; repoint them when the packages are published.

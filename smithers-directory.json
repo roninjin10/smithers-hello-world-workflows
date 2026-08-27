@@ -4,10 +4,10 @@
   "workflows": [
     {
       "name": "hello-world",
-      "entry": "workflows/hello-world.tsx",
+      "entry": "workflows/hello-world.ts",
       "description": "A minimal durable workflow that returns a greeting.",
       "tags": ["hello-world", "demo"],
-      "capabilities": ["agent"]
+      "capabilities": []
     }
   ]
 }

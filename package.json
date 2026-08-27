@@ -1,0 +1,20 @@
+{
+  "name": "smithers-hello-world-workflows",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@smthrs/engine": "file:/Users/williamcory/flows/flows/packages/engine",
+    "@smthrs/flow": "file:/Users/williamcory/flows/flows/packages/flow",
+    "effect": "file:/Users/williamcory/flows/flows/packages/flow/node_modules/effect"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "file:/Users/williamcory/flows/flows/packages/flow/node_modules/@effect/platform-node",
+    "@types/node": "file:/Users/williamcory/flows/flows/packages/flow/node_modules/@types/node",
+    "typescript": "file:/Users/williamcory/flows/flows/packages/flow/node_modules/typescript",
+    "vitest": "file:/Users/williamcory/flows/flows/packages/flow/node_modules/vitest"
+  }
+}
